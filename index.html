@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JR Mármores | Marmoraria em Nova Mutum - MT · Mármores, Quartzitos e Quartzo</title>
+<meta name="description" content="JR Mármores: marmoraria em Nova Mutum - MT desde 2019. Bancadas, cozinhas, lavabos, escadas e áreas gourmet em mármore, quartzito e quartzo. Peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#08160f">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:title" content="JR Mármores · Transformando ambientes com excelência">
+<meta property="og:description" content="Marmoraria em Nova Mutum - MT. Mármores, quartzitos e quartzo sob medida.">
+<meta property="og:image" content="https://jr-marmores-site.vercel.app/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jr-marmores-site.vercel.app/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/logo.webp">
+<link rel="preload" as="image" href="assets/lavatorio-quartzito.webp" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"JR Mármores","description":"Marmoraria: mármores, quartzitos e quartzo sob medida.","telephone":"+55 65 99634-9790","foundingDate":"2019","address":{"@type":"PostalAddress","streetAddress":"R. Cianorte, 3794 S - Cidade Bela","addressLocality":"Nova Mutum","addressRegion":"MT","postalCode":"78456-327","addressCountry":"BR"},"sameAs":["https://www.instagram.com/junior.marmores/","https://linktr.ee/JRMarmores"]}
+</script>
+<style>
+:root{--bg:#08160f;--bg2:#0d2219;--green:#123526;--gold:#d6b24a;--gold2:#f1d98a;--cream:#efe8da;--muted:#9fb0a6;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;--ease:cubic-bezier(.7,0,.2,1);--out:cubic-bezier(.16,1,.3,1)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:var(--sans);font-weight:400;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.loading{overflow:hidden}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+.gold{color:var(--gold)}
+.serif{font-family:var(--serif)}
+::selection{background:var(--gold);color:var(--bg)}
+
+/* grain + marble veins background */
+body:before{content:"";position:fixed;inset:-50%;z-index:100;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+
+/* ============ PRELOADER ============ */
+#loader{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;pointer-events:all}
+#loader .half{position:absolute;left:0;right:0;height:50.5%;background:radial-gradient(ellipse at 50% 100%,#14402c 0%,var(--bg) 70%);transition:transform 1.3s var(--ease)}
+#loader .half.top{top:0}
+#loader .half.bot{bottom:0;background:radial-gradient(ellipse at 50% 0%,#14402c 0%,var(--bg) 70%)}
+#loader .center{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:28px;transition:opacity .5s,transform 1s var(--ease)}
+#loader .logo-wrap{position:relative;width:min(26vw,118px);aspect-ratio:320/328;clip-path:inset(100% 0 0 0);animation:rise 1.2s .5s var(--ease) forwards;filter:drop-shadow(0 20px 50px rgba(214,178,74,.25))}
+#loader .logo-wrap img{width:100%;height:100%}
+#loader .logo-wrap:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%);background-size:250% 100%;background-position:150% 0;mix-blend-mode:overlay;-webkit-mask:url(assets/logo.png) center/contain no-repeat;mask:url(assets/logo.png) center/contain no-repeat;animation:shine 1.4s 1.6s ease-in-out forwards}
+@keyframes rise{to{clip-path:inset(0 0 0 0)}}
+@keyframes shine{to{background-position:-60% 0}}
+#loader .bar{width:120px;height:1px;background:rgba(214,178,74,.2);position:relative;overflow:hidden}
+#loader .bar i{position:absolute;inset:0;background:var(--gold);transform-origin:left;transform:scaleX(0)}
+#loader .count{font:500 11px/1 var(--sans);letter-spacing:.4em;color:var(--muted)}
+#loader.done .center{opacity:0;transform:scale(.92)}
+#loader.done .top{transform:translateY(-101%)}
+#loader.done .bot{transform:translateY(101%)}
+#loader.gone{display:none}
+
+/* ============ CURSOR ============ */
+.cursor{opacity:0;position:fixed;left:0;top:0;z-index:999;pointer-events:none;width:42px;height:42px;margin:-21px 0 0 -21px;border:1px solid var(--gold);border-radius:50%;transition:width .35s var(--out),height .35s var(--out),margin .35s var(--out),background .35s;mix-blend-mode:difference;display:grid;place-items:center;font:600 10px var(--sans);letter-spacing:.15em;color:var(--bg)}
+.cursor.big{width:96px;height:96px;margin:-48px 0 0 -48px;background:var(--gold)}
+@media (hover:none),(max-width:900px){.cursor{display:none}}
+
+/* ============ NAV ============ */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:22px clamp(20px,4vw,56px);transition:background .4s,padding .4s,transform .5s var(--out)}
+nav.solid{background:rgba(8,22,15,.82);backdrop-filter:blur(14px);padding-top:14px;padding-bottom:14px;border-bottom:1px solid rgba(214,178,74,.12)}
+nav.hide{transform:translateY(-100%)}
+nav .brand{display:flex;align-items:center;gap:12px}
+nav .brand img{width:38px;height:auto}
+nav .brand span{font:500 13px var(--sans);letter-spacing:.32em}
+nav ul{display:flex;gap:34px;list-style:none}
+nav ul a{font-size:13px;letter-spacing:.08em;color:var(--muted);position:relative;transition:color .3s}
+nav ul a:after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--out)}
+nav ul a:hover{color:var(--cream)}
+nav ul a:hover:after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 28px;border-radius:100px;background:var(--gold);color:var(--bg);font:600 13px var(--sans);letter-spacing:.06em;position:relative;overflow:hidden;transition:transform .3s var(--out)}
+.btn:before{content:"";position:absolute;inset:0;background:var(--gold2);transform:translateY(101%);transition:transform .45s var(--out);border-radius:inherit}
+.btn:hover:before{transform:none}
+.btn>*{position:relative}
+.btn.ghost{background:transparent;color:var(--cream);border:1px solid rgba(239,232,218,.25)}
+.btn.ghost:before{background:var(--cream)}
+.btn.ghost:hover{color:var(--bg)}
+nav .btn{padding:11px 20px;font-size:12px}
+.burger{display:none;background:none;border:0;width:40px;height:40px;position:relative;cursor:pointer}
+.burger i{position:absolute;left:8px;right:8px;height:1.5px;background:var(--cream);transition:transform .4s var(--out)}
+.burger i:first-child{top:15px}.burger i:last-child{top:24px}
+body.menu .burger i:first-child{transform:translateY(4.5px) rotate(45deg)}
+body.menu .burger i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+@media (max-width:900px){nav ul,nav .btn{display:none}.burger{display:block}}
+.mmenu{position:fixed;inset:0;z-index:49;background:var(--bg2);display:flex;flex-direction:column;justify-content:center;padding:0 32px;gap:10px;clip-path:circle(0 at calc(100% - 40px) 40px);transition:clip-path .8s var(--ease)}
+body.menu .mmenu{clip-path:circle(150% at calc(100% - 40px) 40px)}
+.mmenu a{font:400 clamp(40px,11vw,64px)/1.1 var(--serif)}
+.mmenu a em{color:var(--gold)}
+
+/* ============ HERO ============ */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:4vw;padding:130px clamp(20px,4vw,56px) 80px;position:relative;overflow:hidden}
+.hero .bgvein{position:absolute;inset:0;z-index:-1;opacity:.35}
+.hero .bgvein path{fill:none;stroke:url(#gv);stroke-width:1}
+.eyebrow{font:500 11px var(--sans);letter-spacing:.42em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px}
+.eyebrow:before{content:"";width:38px;height:1px;background:var(--gold)}
+.hero h1{font:400 clamp(52px,8.6vw,138px)/.92 var(--serif);letter-spacing:-.02em;margin:26px 0 30px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.line{display:block;overflow:hidden;padding-bottom:.06em}
+.line>span{display:block;transform:translateY(110%);transition:transform 1.3s var(--out)}
+.ready .line>span{transform:none}
+.ready .line:nth-child(2)>span{transition-delay:.1s}.ready .line:nth-child(3)>span{transition-delay:.2s}
+.hero p.lead{max-width:470px;color:var(--muted);font-size:clamp(15px,1.2vw,17px);opacity:0;transform:translateY(20px);transition:1s .5s var(--out)}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px;opacity:0;transform:translateY(20px);transition:1s .65s var(--out)}
+.ready .hero p.lead,.ready .hero .ctas{opacity:1;transform:none}
+.hero .visual{position:relative;height:min(78vh,720px)}
+.hero .slab{position:absolute;overflow:hidden;border-radius:4px;clip-path:inset(100% 0 0 0);transition:clip-path 1.6s var(--ease)}
+.ready .hero .slab{clip-path:inset(0 0 0 0)}
+.hero .slab img{width:100%;height:120%;object-fit:cover;transform:scale(1.25);transition:transform 2.2s var(--out)}
+.ready .hero .slab img{transform:scale(1)}
+.hero .s1{inset:0 18% 8% 0}
+.hero .s2{width:44%;height:42%;right:0;bottom:0;transition-delay:.35s;border:6px solid var(--bg)}
+.hero .badge{position:absolute;left:-46px;bottom:14%;width:132px;height:132px;z-index:3;animation:spin 22s linear infinite}
+.hero .badge text{font:600 10.5px var(--sans);letter-spacing:.32em;fill:var(--gold)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .badge-core{position:absolute;left:-1px;bottom:calc(14% + 45px);width:42px;z-index:3;transform:translateX(0)}
+.scrollhint{position:absolute;left:clamp(20px,4vw,56px);bottom:28px;font:500 10px var(--sans);letter-spacing:.4em;color:var(--muted);display:flex;align-items:center;gap:12px}
+.scrollhint i{width:1px;height:40px;background:linear-gradient(var(--gold),transparent);animation:drip 2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:110px}.hero .visual{height:115vw;max-height:620px}.hero .badge{left:auto;right:-10px;bottom:auto;top:-40px;width:110px;height:110px}.hero .badge-core{display:none}.scrollhint{display:none}}
+
+/* ============ MARQUEE ============ */
+.marquee{border-block:1px solid rgba(214,178,74,.18);padding:26px 0;overflow:hidden;white-space:nowrap;background:var(--bg2)}
+.marquee .track{display:inline-flex;animation:mq 32s linear infinite}
+.marquee span{font:italic 400 clamp(30px,4vw,58px)/1 var(--serif);padding:0 34px;display:inline-flex;align-items:center;gap:68px}
+.marquee span:after{content:"✦";font-size:.45em;color:var(--gold);font-style:normal}
+.marquee span:nth-child(even){-webkit-text-stroke:1px var(--cream);color:transparent}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ============ SECTIONS ============ */
+section{position:relative}
+.wrap,.info{content-visibility:auto;contain-intrinsic-size:auto 900px}
+.wrap{padding:clamp(90px,13vw,170px) clamp(20px,4vw,56px)}
+.h2{font:400 clamp(40px,5.6vw,88px)/.98 var(--serif);letter-spacing:-.015em}
+.h2 em{font-style:italic;color:var(--gold)}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1.1s var(--out),transform 1.1s var(--out)}
+.reveal.in{opacity:1;transform:none}
+
+/* manifesto */
+.manifesto{display:grid;grid-template-columns:.4fr 1fr;gap:5vw}
+.manifesto .txt{font:400 clamp(28px,3.4vw,52px)/1.18 var(--serif)}
+.manifesto .txt .w{color:rgba(239,232,218,.16);transition:color .4s}
+.manifesto .txt .w.on{color:var(--cream)}
+.manifesto .txt .w.g.on{color:var(--gold);font-style:italic}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(214,178,74,.18);margin-top:80px;border:1px solid rgba(214,178,74,.18)}
+.stats div{background:var(--bg);padding:34px 28px}
+.stats b{display:block;font:400 clamp(44px,5vw,76px)/1 var(--serif);color:var(--gold)}
+.stats small{color:var(--muted);font-size:13px;letter-spacing:.05em}
+@media (max-width:900px){.manifesto{grid-template-columns:1fr}.stats{grid-template-columns:1fr}}
+
+/* horizontal gallery */
+.hgal{height:420vh}
+.hgal .sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hgal .head{display:flex;justify-content:space-between;align-items:end;gap:30px;padding:0 clamp(20px,4vw,56px);margin-bottom:44px}
+.hgal .head p{max-width:330px;color:var(--muted);font-size:15px}
+.hgal .row{display:flex;gap:28px;padding-left:clamp(20px,4vw,56px);will-change:transform}
+.card{flex:0 0 auto;width:clamp(250px,27vw,400px);position:relative}
+.card .ph{aspect-ratio:4/5;overflow:hidden;border-radius:3px;position:relative}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--out),filter .8s}
+.card:hover .ph img{transform:scale(1.07)}
+.card .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(8,22,15,.75));pointer-events:none}
+.card .meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px}
+.card h3{font:400 26px/1.1 var(--serif)}
+.card .meta span{font-size:11px;letter-spacing:.3em;color:var(--gold)}
+.card .tag{position:absolute;left:18px;bottom:16px;z-index:2;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--cream)}
+.card:nth-child(even){margin-top:70px}
+.progress{margin:44px clamp(20px,4vw,56px) 0;height:1px;background:rgba(239,232,218,.12)}
+.progress i{display:block;height:100%;background:var(--gold);transform-origin:left;transform:scaleX(0)}
+@media (max-width:900px){.hgal{height:auto}.hgal .sticky{position:static;height:auto;padding:100px 0}.hgal .row{overflow-x:auto;scroll-snap-type:x mandatory;padding-right:20px;transform:none!important;scrollbar-width:none}.hgal .row::-webkit-scrollbar{display:none}.card{scroll-snap-align:start;width:78vw}.card:nth-child(even){margin-top:0}.hgal .head{flex-direction:column;align-items:start}.progress{display:none}}
+
+/* stones */
+.stones-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:60px}
+.stones{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stone{position:relative;border:1px solid rgba(214,178,74,.2);border-radius:4px;padding:30px 26px 28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transform-style:preserve-3d;transition:transform .25s ease-out,border-color .4s;background:var(--bg2)}
+.stone:hover{border-color:var(--gold)}
+.stone .tex{position:absolute;inset:0;opacity:.0;transition:opacity .7s;background-size:cover;background-position:center}
+.stone:hover .tex{opacity:.28}
+.stone .n{font:400 14px var(--serif);color:var(--gold);position:relative}
+.stone h3{font:400 38px/1 var(--serif);margin-bottom:14px;position:relative}
+.stone p{color:var(--muted);font-size:14px;position:relative}
+.stone .glare{position:absolute;inset:0;background:radial-gradient(circle at var(--x,50%) var(--y,50%),rgba(241,217,138,.18),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
+.stone:hover .glare{opacity:1}
+@media (max-width:1000px){.stones{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.stones{grid-template-columns:1fr}.stone{min-height:260px}}
+
+/* services split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.split .imgbox{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:4px}
+.split .imgbox img{width:100%;height:118%;object-fit:cover;will-change:transform}
+.split .imgbox .frame{position:absolute;inset:16px;border:1px solid rgba(214,178,74,.5);pointer-events:none}
+.list{margin-top:46px;border-top:1px solid rgba(239,232,218,.12)}
+.list li{list-style:none;display:flex;gap:22px;align-items:baseline;padding:22px 0;border-bottom:1px solid rgba(239,232,218,.12);transition:padding .4s var(--out)}
+.list li:hover{padding-left:14px}
+.list li b{font:400 14px var(--serif);color:var(--gold);min-width:28px}
+.list li span{font:400 clamp(22px,2.2vw,30px)/1.2 var(--serif)}
+.list li small{display:block;color:var(--muted);font:400 14px var(--sans);margin-top:4px}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+
+/* process */
+.process{background:var(--cream);color:var(--bg)}
+.process .eyebrow{color:#7a6120}.process .eyebrow:before{background:#7a6120}
+.process .h2 em{color:#9b7a22}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:70px;counter-reset:s}
+.step{padding:34px 28px 10px 0;border-top:1px solid rgba(8,22,15,.2);position:relative}
+.step:before{content:"";position:absolute;top:-1px;left:0;height:2px;width:0;background:var(--bg);transition:width 1.2s var(--out)}
+.step.in:before{width:100%}
+.step i{font:italic 400 64px/1 var(--serif);color:#9b7a22;display:block;margin-bottom:18px}
+.step h3{font:500 22px/1.2 var(--serif);font-size:26px;margin-bottom:10px}
+.step p{font-size:14px;color:#41524a}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:20px}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* mosaic */
+.mosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:7vw;gap:14px}
+.mosaic figure{overflow:hidden;border-radius:3px;position:relative}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--out)}
+.mosaic figure:hover img{transform:scale(1.06)}
+.mosaic figure{clip-path:inset(12% 12% 12% 12%);transition:clip-path 1.4s var(--ease)}
+.mosaic figure.in{clip-path:inset(0)}
+.m1{grid-column:1/6;grid-row:span 6}.m2{grid-column:6/9;grid-row:span 4}.m3{grid-column:9/13;grid-row:span 5}.m4{grid-column:6/9;grid-row:span 4}.m5{grid-column:9/13;grid-row:span 5}.m6{grid-column:1/6;grid-row:span 4}
+@media (max-width:800px){.mosaic{grid-auto-rows:22vw}.m1{grid-column:1/13;grid-row:span 4}.m2,.m3,.m4,.m5{grid-column:span 6;grid-row:span 3}.m6{grid-column:1/13;grid-row:span 3}}
+
+/* CTA */
+.cta{text-align:center;overflow:hidden}
+.cta .big{font:400 clamp(56px,11vw,190px)/.9 var(--serif);letter-spacing:-.03em}
+.cta .big em{font-style:italic;color:var(--gold)}
+.cta p{color:var(--muted);max-width:520px;margin:30px auto 44px}
+.cta .ring{position:absolute;left:50%;top:50%;width:min(90vw,900px);aspect-ratio:1;border:1px solid rgba(214,178,74,.12);border-radius:50%;transform:translate(-50%,-50%);z-index:-1}
+.cta .ring.r2{width:min(65vw,640px)}
+.info{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:1px;background:rgba(214,178,74,.18);border-block:1px solid rgba(214,178,74,.18)}
+.info>div{background:var(--bg);padding:44px clamp(20px,4vw,56px)}
+.info h4{font:500 11px var(--sans);letter-spacing:.38em;color:var(--gold);margin-bottom:16px;text-transform:uppercase}
+.info p,.info a{font:400 24px/1.35 var(--serif)}
+.info a:hover{color:var(--gold)}
+.info iframe{width:100%;height:100%;min-height:220px;border:0;filter:grayscale(1) invert(.92) hue-rotate(110deg) contrast(.9);border-radius:3px}
+.info .mapbox{padding:0}
+@media (max-width:900px){.info{grid-template-columns:1fr}}
+footer{padding:34px clamp(20px,4vw,56px);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:12px;color:var(--muted);letter-spacing:.05em}
+footer .brand{display:flex;align-items:center;gap:12px}
+footer img{width:30px}
+
+/* whatsapp float */
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35);transform:scale(0);transition:transform .6s var(--out)}
+.ready .wa{transform:scale(1)}
+.wa:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2.2s infinite}
+@keyframes ping{to{transform:scale(1.7);opacity:0}}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.hgal{height:auto}.hgal .sticky{position:static;height:auto}}
+</style>
+</head>
+<body class="loading">
+
+<!-- PRELOADER -->
+<div id="loader" aria-hidden="true">
+  <div class="half top"></div><div class="half bot"></div>
+  <div class="center">
+    <div class="logo-wrap"><img src="assets/logo.webp" alt="" width="320" height="328"></div>
+    <div class="bar"><i></i></div>
+    <div class="count">000</div>
+  </div>
+</div>
+
+<div class="cursor"></div>
+
+<nav id="nav">
+  <a href="#topo" class="brand" aria-label="JR Mármores - início"><img src="assets/logo-sm.webp" alt="JR Mármores" width="38" height="39"><span>JR MÁRMORES</span></a>
+  <ul>
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#pedras">Pedras</a></li>
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#processo">Processo</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a class="btn magnetic" href="https://wa.me/5565996349790?text=Ol%C3%A1%2C%20JR%20M%C3%A1rmores!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener"><span>Orçamento</span></a>
+  <button class="burger" aria-label="Abrir menu"><i></i><i></i></button>
+</nav>
+<div class="mmenu">
+  <a href="#projetos">Projetos</a>
+  <a href="#pedras">Pedras</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#processo">Processo</a>
+  <a href="#contato"><em>Contato</em></a>
+</div>
+
+<main id="topo">
+<!-- HERO -->
+<section class="hero">
+  <svg class="bgvein" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="gv" x1="0" x2="1"><stop offset="0" stop-color="#d6b24a" stop-opacity="0"/><stop offset=".5" stop-color="#d6b24a"/><stop offset="1" stop-color="#d6b24a" stop-opacity="0"/></linearGradient></defs>
+    <path d="M0 720 C 300 650, 420 820, 760 700 S 1200 560, 1440 640"/>
+    <path d="M200 0 C 260 200, 160 380, 320 560 S 420 800, 380 900"/>
+  </svg>
+  <div class="copy">
+    <div class="eyebrow">Marmoraria · Nova Mutum - MT</div>
+    <h1>
+      <span class="line"><span>A pedra certa</span></span>
+      <span class="line"><span><em>transforma</em></span></span>
+      <span class="line"><span>o ambiente.</span></span>
+    </h1>
+    <p class="lead">Mármores, quartzitos e quartzo cortados sob medida para cozinhas, lavabos, escadas e áreas gourmet. Desde 2019 entregando peças que duram gerações.</p>
+    <div class="ctas">
+      <a class="btn magnetic" href="https://wa.me/5565996349790?text=Ol%C3%A1%2C%20JR%20M%C3%A1rmores!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener"><span>Solicitar orçamento</span><span>→</span></a>
+      <a class="btn ghost magnetic" href="#projetos"><span>Ver projetos</span></a>
+    </div>
+  </div>
+  <div class="visual">
+    <div class="slab s1" data-cursor="JR"><img src="assets/lavatorio-quartzito.webp" alt="Cuba esculpida em quartzito verde bruto" width="800" height="988" fetchpriority="high" data-par="-0.08"></div>
+    <div class="slab s2"><img src="assets/escada.webp" alt="Escada revestida em pedra verde" width="686" height="858" data-par="0.06"></div>
+    <svg class="badge" viewBox="0 0 132 132" aria-hidden="true"><defs><path id="c" d="M66,66 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#c">EXCELÊNCIA · SOFISTICAÇÃO · DESDE 2019 ·</textPath></text></svg>
+  </div>
+  <div class="scrollhint"><i></i>ROLE</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Mármore</span><span>Quartzito</span><span>Quartzo</span><span>Granito</span><span>Sob medida</span><span>Mármore</span><span>Quartzito</span><span>Quartzo</span><span>Granito</span><span>Sob medida</span>
+</div></div>
+
+<!-- MANIFESTO -->
+<section class="wrap">
+  <div class="manifesto">
+    <div class="eyebrow reveal">Quem somos</div>
+    <div>
+      <p class="txt" id="mtxt">Cada pedra carrega milhões de anos de história. Nosso trabalho é revelar a beleza que já existe nela e transformar essa matéria bruta em peças únicas, pensadas para o seu projeto, com excelência e sofisticação em cada detalhe.</p>
+      <div class="stats reveal">
+        <div><b data-count="2019">2019</b><small>Ano de fundação</small></div>
+        <div><b data-count="100" data-suffix="%">100%</b><small>Peças cortadas sob medida</small></div>
+        <div><b>MT</b><small>Nova Mutum e região</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HORIZONTAL GALLERY -->
+<section class="hgal" id="projetos">
+  <div class="sticky">
+    <div class="head">
+      <h2 class="h2">Projetos que <em>falam</em><br>por si.</h2>
+      <p>Ambientes reais entregues pela JR Mármores. Role para percorrer a galeria.</p>
+    </div>
+    <div class="row" id="hrow">
+      <article class="card" data-cursor="VER"><div class="ph"><img src="assets/ilha-gourmet.webp" alt="Ilha gourmet em granito preto" loading="lazy" width="686" height="858"><div class="tag">Área gourmet</div></div><div class="meta"><h3>Ilha monolítica</h3><span>01</span></div></article>
+      <article class="card" data-cursor="VER"><div class="ph"><img src="assets/cuba-esculpida.webp" alt="Cuba esculpida em quartzito" loading="lazy" width="686" height="858"><div class="tag">Lavabo</div></div><div class="meta"><h3>Cuba esculpida</h3><span>02</span></div></article>
+      <article class="card" data-cursor="VER"><div class="ph"><img src="assets/cozinha-marmore-negro.webp" alt="Cozinha com bancada em mármore negro" loading="lazy" width="686" height="858"><div class="tag">Cozinha</div></div><div class="meta"><h3>Mármore negro</h3><span>03</span></div></article>
+      <article class="card" data-cursor="VER"><div class="ph"><img src="assets/area-gourmet.webp" alt="Área gourmet com bancada preta" loading="lazy" width="686" height="858"><div class="tag">Área gourmet</div></div><div class="meta"><h3>Varanda gourmet</h3><span>04</span></div></article>
+      <article class="card" data-cursor="VER"><div class="ph"><img src="assets/ilha-cascata.webp" alt="Ilha em cascata branca com veios" loading="lazy" width="686" height="858"><div class="tag">Cozinha</div></div><div class="meta"><h3>Ilha em cascata</h3><span>05</span></div></article>
+      <article class="card" data-cursor="VER"><div class="ph"><img src="assets/lavabo.webp" alt="Lavabo com bancada esculpida" loading="lazy" width="686" height="858"><div class="tag">Lavabo</div></div><div class="meta"><h3>Calha esculpida</h3><span>06</span></div></article>
+      <article class="card" data-cursor="VER"><div class="ph"><img src="assets/cozinha-quartzito.webp" alt="Cozinha com bancada em quartzito" loading="lazy" width="686" height="858"><div class="tag">Cozinha</div></div><div class="meta"><h3>Quartzito natural</h3><span>07</span></div></article>
+      <article class="card" data-cursor="VER"><div class="ph"><img src="assets/espaco-gourmet.webp" alt="Espaço gourmet com bancada escura" loading="lazy" width="686" height="858"><div class="tag">Área gourmet</div></div><div class="meta"><h3>Espaço de convívio</h3><span>08</span></div></article>
+    </div>
+    <div class="progress"><i id="hprog"></i></div>
+  </div>
+</section>
+
+<!-- STONES -->
+<section class="wrap" id="pedras">
+  <div class="stones-head">
+    <div><div class="eyebrow reveal">Materiais</div><h2 class="h2 reveal" style="margin-top:22px">Escolha a <em>pedra</em><br>do seu projeto.</h2></div>
+    <a class="btn ghost magnetic reveal" href="https://wa.me/5565996349790?text=Ol%C3%A1!%20Quero%20ajuda%20para%20escolher%20a%20pedra%20do%20meu%20projeto." target="_blank" rel="noopener"><span>Ajuda para escolher</span><span>→</span></a>
+  </div>
+  <div class="stones">
+    <div class="stone reveal"><div class="tex" style="background-image:url(assets/ilha-cascata.webp)"></div><div class="glare"></div><span class="n">I.</span><div><h3>Mármore</h3><p>Veios únicos e elegância atemporal. Ideal para lavabos, painéis e peças de destaque.</p></div></div>
+    <div class="stone reveal"><div class="tex" style="background-image:url(assets/cuba-esculpida.webp)"></div><div class="glare"></div><span class="n">II.</span><div><h3>Quartzito</h3><p>A beleza do mármore com a resistência que a cozinha pede. Natural e marcante.</p></div></div>
+    <div class="stone reveal"><div class="tex" style="background-image:url(assets/cozinha-quartzito.webp)"></div><div class="glare"></div><span class="n">III.</span><div><h3>Quartzo</h3><p>Uniforme, de baixa porosidade e fácil manutenção. Para o dia a dia intenso.</p></div></div>
+    <div class="stone reveal"><div class="tex" style="background-image:url(assets/ilha-gourmet.webp)"></div><div class="glare"></div><span class="n">IV.</span><div><h3>Granito</h3><p>Durabilidade máxima com ótimo custo-benefício para bancadas e áreas externas.</p></div></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="wrap" id="servicos" style="padding-top:0">
+  <div class="split">
+    <div class="imgbox reveal" data-cursor="JR"><img src="assets/fabricacao.webp" alt="Profissional da JR Mármores fazendo o acabamento de uma peça" loading="lazy" width="686" height="858" data-par="-0.1"><div class="frame"></div></div>
+    <div>
+      <div class="eyebrow reveal">O que fazemos</div>
+      <h2 class="h2 reveal" style="margin-top:22px">Qualidade que começa na <em>fabricação.</em></h2>
+      <ul class="list">
+        <li class="reveal"><b>01</b><div><span>Cozinhas e ilhas</span><small>Bancadas, ilhas em cascata, cubas esculpidas e frontões.</small></div></li>
+        <li class="reveal"><b>02</b><div><span>Banheiros e lavabos</span><small>Cubas esculpidas, calhas úmidas e painéis.</small></div></li>
+        <li class="reveal"><b>03</b><div><span>Áreas gourmet</span><small>Churrasqueiras, bancadas externas e balcões.</small></div></li>
+        <li class="reveal"><b>04</b><div><span>Escadas, pisos e fachadas</span><small>Revestimentos que valorizam o projeto arquitetônico.</small></div></li>
+        <li class="reveal"><b>05</b><div><span>Manutenção e reparos</span><small>Polimento, recuperação e pequenos ajustes em peças existentes.</small></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process wrap" id="processo">
+  <div class="eyebrow reveal">Como trabalhamos</div>
+  <h2 class="h2 reveal" style="margin-top:22px;max-width:900px">Do primeiro contato à <em>instalação</em>, sem dor de cabeça.</h2>
+  <div class="steps">
+    <div class="step reveal"><i>01</i><h3>Conversa e orçamento</h3><p>Você nos chama no WhatsApp, entende as opções e recebe o orçamento.</p></div>
+    <div class="step reveal"><i>02</i><h3>Medição técnica</h3><p>Vamos até a obra e medimos com precisão para um encaixe perfeito.</p></div>
+    <div class="step reveal"><i>03</i><h3>Corte e acabamento</h3><p>A pedra é trabalhada em nossa fábrica com cuidado em cada detalhe.</p></div>
+    <div class="step reveal"><i>04</i><h3>Instalação</h3><p>Equipe própria instala e entrega o ambiente pronto para usar.</p></div>
+  </div>
+</section>
+
+<!-- MOSAIC -->
+<section class="wrap">
+  <div class="stones-head"><h2 class="h2 reveal">Detalhes que<br><em>ficam.</em></h2><a class="btn ghost magnetic reveal" href="https://www.instagram.com/junior.marmores/" target="_blank" rel="noopener"><span>@junior.marmores</span><span>↗</span></a></div>
+  <div class="mosaic">
+    <figure class="m1"><img src="assets/escada.webp" alt="Escada em pedra escura com jardim interno" loading="lazy" width="686" height="858"></figure>
+    <figure class="m2"><img src="assets/amostras.webp" alt="Amostras de mármores e granitos" loading="lazy" width="686" height="858"></figure>
+    <figure class="m3"><img src="assets/fachada.webp" alt="Fachada com revestimento em pedra clara" loading="lazy" width="686" height="858"></figure>
+    <figure class="m4"><img src="assets/cozinha-escura.webp" alt="Bancada escura com iluminação" loading="lazy" width="686" height="858"></figure>
+    <figure class="m5"><img src="assets/lavabo.webp" alt="Lavabo iluminado com bancada clara" loading="lazy" width="686" height="858"></figure>
+    <figure class="m6"><img src="assets/espaco-gourmet.webp" alt="Espaço gourmet" loading="lazy" width="686" height="858" style="object-position:50% 70%"></figure>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta wrap" id="contato">
+  <div class="ring"></div><div class="ring r2"></div>
+  <div class="eyebrow reveal" style="justify-content:center">Vamos conversar</div>
+  <h2 class="big reveal" style="margin-top:28px">Seu projeto<br>merece <em>pedra.</em></h2>
+  <p class="reveal">Conte o que você precisa e receba um orçamento da JR Mármores direto no WhatsApp.</p>
+  <a class="btn magnetic reveal" href="https://wa.me/5565996349790?text=Ol%C3%A1%2C%20JR%20M%C3%A1rmores!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener"><span>Chamar no WhatsApp</span><span>→</span></a>
+</section>
+
+<div class="info">
+  <div><h4>Fale conosco</h4><a href="https://wa.me/5565996349790" target="_blank" rel="noopener">(65) 99634-9790</a><br><a href="https://www.instagram.com/junior.marmores/" target="_blank" rel="noopener">@junior.marmores</a></div>
+  <div><h4>Onde estamos</h4><p>R. Cianorte, 3794 S<br>Cidade Bela · Nova Mutum - MT</p></div>
+  <div class="mapbox"><iframe title="Mapa JR Mármores" loading="lazy" src="https://maps.google.com/maps?q=R.%20Cianorte%2C%203794%20Cidade%20Bela%2C%20Nova%20Mutum%20MT&z=15&output=embed"></iframe></div>
+</div>
+</main>
+
+<footer>
+  <div class="brand"><img src="assets/logo-sm.webp" alt="" width="30" height="31" loading="lazy">© <span id="yr">2026</span> JR Mármores · Marmoraria</div>
+  <div>Transformando ambientes com excelência e sofisticação</div>
+</footer>
+
+<a class="wa" href="https://wa.me/5565996349790?text=Ol%C3%A1%2C%20JR%20M%C3%A1rmores!" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.7c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-4 1 1.1-3.9-.3-.4C5.6 19.9 5 18 5 16 5 9.9 9.9 5 16 5s11 4.9 11 11-4.9 10.7-11 10.7zm6-8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.8-1-2.5-.3-.7-.5-.6-.8-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* ---------- preloader ---------- */
+const L=$('#loader'),bar=$('#loader .bar i'),cnt=$('#loader .count');
+let p=0,loaded=false;const t0=performance.now(),MIN=RM?300:2200;
+addEventListener('load',()=>loaded=true);setTimeout(()=>loaded=true,6000);
+(function tick(){const el=performance.now()-t0;const target=loaded?100:Math.min(90,el/MIN*100);p+=(target-p)*.08;const v=Math.min(100,Math.round(p));
+bar.style.transform=`scaleX(${v/100})`;cnt.textContent=String(v).padStart(3,'0');
+if(v>=100&&el>MIN){L.classList.add('done');document.body.classList.remove('loading');setTimeout(()=>document.body.classList.add('ready'),350);setTimeout(()=>L.classList.add('gone'),1500)}else requestAnimationFrame(tick)})();
+
+/* ---------- menu / nav ---------- */
+$('.burger').onclick=()=>document.body.classList.toggle('menu');
+$$('.mmenu a').forEach(a=>a.onclick=()=>document.body.classList.remove('menu'));
+const nav=$('#nav');let ly=0;
+
+/* ---------- manifesto words ---------- */
+const mt=$('#mtxt'),gold=['milhões','beleza','únicas','excelência','sofisticação'];
+mt.innerHTML=mt.textContent.split(' ').map(w=>`<span class="w${gold.some(g=>w.includes(g))?' g':''}">${w}</span>`).join(' ');
+const words=$$('#mtxt .w');
+
+/* ---------- reveal ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);
+ const c=e.target.querySelector('[data-count]');c&&count(c)}}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+$$('.reveal,.mosaic figure,.step').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.stones,.steps,.list')?((i%4)*.1):0)+'s';io.observe(el)});
+function count(el){const end=+el.dataset.count,suf=el.dataset.suffix||'',st=end>1000?end-60:0,d=1600,t=performance.now();
+ (function f(n){const k=Math.min(1,(n-t)/d),e=1-Math.pow(1-k,4);el.textContent=Math.round(st+(end-st)*e)+suf;k<1&&requestAnimationFrame(f)})(t)}
+
+/* ---------- scroll loop ---------- */
+const hg=$('.hgal'),row=$('#hrow'),prog=$('#hprog'),pars=$$('[data-par]');
+const desktop=()=>innerWidth>900&&!RM;
+function onScroll(){const y=scrollY,vh=innerHeight;
+ nav.classList.toggle('solid',y>40);nav.classList.toggle('hide',y>ly&&y>600&&!document.body.classList.contains('menu'));ly=y;
+ if(desktop()){const r=hg.getBoundingClientRect(),total=hg.offsetHeight-vh,k=Math.min(1,Math.max(0,-r.top/total));
+  const max=row.scrollWidth-innerWidth+80;row.style.transform=`translate3d(${-k*max}px,0,0)`;prog.style.transform=`scaleX(${k})`;}
+ const mr=mt.getBoundingClientRect(),mk=(vh*.85-mr.top)/(mr.height+vh*.3),n=Math.floor(mk*words.length);
+ words.forEach((w,i)=>w.classList.toggle('on',i<n));
+ if(!RM)pars.forEach(im=>{const r=im.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<vh){im.style.transform=`translate3d(0,${(r.top+r.height/2-vh/2)*+im.dataset.par}px,0)`}});
+}
+let tk=false;addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{onScroll();tk=false})}},{passive:true});
+addEventListener('resize',onScroll);onScroll();
+
+/* ---------- cursor + magnetic + tilt (desktop) ---------- */
+if(matchMedia('(hover:hover)').matches&&!RM){
+ const c=$('.cursor');let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
+ addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;c.style.opacity=1});
+ (function loop(){cx+=(mx-cx)*.18;cy+=(my-cy)*.18;c.style.transform=`translate3d(${cx}px,${cy}px,0)`;requestAnimationFrame(loop)})();
+ $$('[data-cursor]').forEach(el=>{el.onmouseenter=()=>{c.classList.add('big');c.textContent=el.dataset.cursor};el.onmouseleave=()=>{c.classList.remove('big');c.textContent=''}});
+ $$('.magnetic').forEach(b=>{b.onmousemove=e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`};b.onmouseleave=()=>b.style.transform=''});
+ $$('.stone').forEach(s=>{s.onmousemove=e=>{const r=s.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  s.style.transform=`perspective(900px) rotateY(${(x-.5)*10}deg) rotateX(${(.5-y)*10}deg)`;s.style.setProperty('--x',x*100+'%');s.style.setProperty('--y',y*100+'%')};s.onmouseleave=()=>s.style.transform=''});
+}
+})();
+</script>
+</body>
+</html>
